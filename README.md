@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Dev — Your Personal Study Buddy Telegram Bot
 
 ## What this bot does
@@ -151,3 +152,7 @@ You can add this to your resume as:
 - Features: study tracking, LeetCode problem delivery, interview tips, job board integration
 
 This shows: Python, API integration, scheduling, deployment — all skills MNC and foreign companies love!
+=======
+# AI-Study-Buddy-Telegram-Bot
+AI-powered Telegram Study Buddy Bot using Python and Telegram Bot API. Features daily reminders, LeetCode problems, interview tips, job alerts, streak tracking, progress monitoring, and automated notifications with interactive inline buttons. Supports deployment on Railway with dotenv environment management.
+>>>>>>> 3422be995b14ccae70eb6eaae1dd63dc0180368c
